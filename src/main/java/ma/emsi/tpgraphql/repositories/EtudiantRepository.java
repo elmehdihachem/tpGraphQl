@@ -1,4 +1,7 @@
 package ma.emsi.tpgraphql.repositories;
 
-public interface EtudiantRepository {
+import ma.emsi.tpgraphql.model.Etudiant;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface EtudiantRepository extends JpaRepository<Etudiant, Long> {
 }
